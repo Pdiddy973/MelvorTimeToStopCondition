@@ -25,8 +25,8 @@ public class TimeToStopMod : IMod
     static readonly PropertyInfo? s_label = typeof(TrackerBankView).GetProperty("TimeUntilDepletionLabel", Private);
     static readonly PropertyInfo? s_depleted = typeof(TrackerBankView).GetProperty("TimeUntilDepleted", Private);
 
-    static readonly LocalizedString s_untilStop = new("{0:numbertime(h):abbr auto noless} until stop");
-    static readonly LocalizedString s_measuring = new("measuring time until stop");
+    static readonly LocalizedString s_untilStop = new(Lang.T("{0:numbertime(h):abbr auto noless} until stop"));
+    static readonly LocalizedString s_measuring = new(Lang.T("measuring time until stop"));
     const string Separator = " · ";
     const string BaseMeta = "time_to_stop_base";
     const string WrittenMeta = "time_to_stop_written";

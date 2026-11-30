@@ -1,0 +1,4 @@
+{
+  "{0:numbertime(h):abbr auto noless} until stop": "{0:numbertime(h):abbr auto noless} until stop",
+  "measuring time until stop": "measuring time until stop"
+}
