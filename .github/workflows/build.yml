@@ -24,6 +24,9 @@ jobs:
         with:
           dotnet-version: 10.0.x
 
+      - name: Check translations
+        run: python3 .github/check-lang.py
+
       - name: Build stand-in game folder
         run: bash refs/build-refs.sh
 
@@ -48,12 +51,14 @@ jobs:
 
       - name: Make zip
         run: |
-          mkdir -p stage/mods/TimeToStop dist
+          mkdir -p stage/mods/TimeToStop/lang dist
           cp build/TimeToStop.dll README.txt stage/mods/TimeToStop/
+          cp lang/*.json stage/mods/TimeToStop/lang/
           zip_name="TimeToStop-${{ steps.version.outputs.version }}.zip"
-          (cd stage && zip -X "../dist/$zip_name" mods/TimeToStop/TimeToStop.dll mods/TimeToStop/README.txt)
+          files="$(cd stage && find mods -type f | sort)"
+          (cd stage && printf '%s\n' "$files" | zip -X "../dist/$zip_name" -@)
           entries="$(unzip -Z1 "dist/$zip_name" | sort | tr '\n' ' ')"
-          expected="$(printf '%s\n' mods/TimeToStop/TimeToStop.dll mods/TimeToStop/README.txt | sort | tr '\n' ' ')"
+          expected="$( (printf '%s\n' mods/TimeToStop/TimeToStop.dll mods/TimeToStop/README.txt; for f in lang/*.json; do echo "mods/TimeToStop/$f"; done) | sort | tr '\n' ' ')"
           if [ "$entries" != "$expected" ]; then
             echo "::error::The zip holds something unexpected: $entries"
             exit 1
