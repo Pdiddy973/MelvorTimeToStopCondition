@@ -1,4 +1,4 @@
-Time to Stop 0.3.0  -  a mod for Melvor Idle 2
+Time to Stop 0.2.0  -  a mod for Melvor Idle 2
 ===============================================
 
 Shows how long until an action's stop condition is reached, next to the game's own "until ...
@@ -38,7 +38,7 @@ the right of each line and send it in: https://github.com/Pdiddy973/MelvorTimeTo
 
 TESTED WITH
 -----------
-Melvor Idle 2 0.11.7-alpha and Melvor Mod Loader 0.3.0.
+Melvor Idle 2 0.11.7-alpha and Melvor Mod Loader 0.3.2.
 
 This mod was written with the help of Claude, Anthropic's AI assistant, and tested in game by
 Pdiddy973.
