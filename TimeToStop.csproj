@@ -3,7 +3,7 @@
     <TargetFramework>net10.0</TargetFramework>
     <AssemblyName>TimeToStop</AssemblyName>
     <RootNamespace>TimeToStop</RootNamespace>
-    <Version>0.2.0</Version>
+    <Version>0.3.0</Version>
     <Product>Melvor Idle 2 Time to Stop</Product>
     <AssemblyTitle>Time to Stop</AssemblyTitle>
     <Description>Shows the time left until the action stop condition is reached, next to the time until depletion in the skill footer (requires Melvor Mod Loader).</Description>

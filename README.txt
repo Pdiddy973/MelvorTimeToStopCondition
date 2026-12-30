@@ -1,4 +1,4 @@
-Time to Stop 0.2.0  -  a mod for Melvor Idle 2
+Time to Stop 0.3.0  -  a mod for Melvor Idle 2
 ===============================================
 
 Shows how long until an action's stop condition is reached, next to the game's own "until ...
@@ -7,14 +7,23 @@ depleted" time in the skill footer, for example
 Works with every stop the game offers (level, items made, gained, owned, spent or kept). It reads
 "measuring time until stop" until two actions have finished.
 
+With the Action Queue mod installed, it also shows the time until the queue's running step ends
+and, for a step in a "Loop until", until the loop ends. Action Queue is not required.
+
 REQUIRES
 --------
-Melvor Mod Loader 0.1.3 or newer (install it first).
+Melvor Mod Loader 0.3.1 or newer (install it first).
 
 INSTALL
 -------
 Extract the zip into the game folder (Steam > right-click Melvor Idle 2 > Manage > Browse local
 files). The mod ends up in mods\TimeToStop\TimeToStop.dll. Start the game.
+
+SETTINGS
+--------
+Open Time to Stop in the loader's Mods menu (F1) to choose which times are shown. The Action
+Queue options are only there when that mod is loaded. The choices are kept in settings.json next
+to the DLL.
 
 UNINSTALL
 ---------

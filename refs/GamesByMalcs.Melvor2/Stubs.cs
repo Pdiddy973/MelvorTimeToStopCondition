@@ -8,14 +8,27 @@ namespace GamesByMalcs.Melvor2.Localization
     public class LocalizedString
     {
         public LocalizedString(string message) => throw null!;
+        public string Text => throw null!;
         public string Format(params object?[] args) => throw null!;
+    }
+}
+
+namespace GamesByMalcs.Melvor2.CustomControls
+{
+    public class PanelContainerPopup : PanelContainer
+    {
+        public event EventHandler? Closed { add => throw null!; remove => throw null!; }
+        public void Open() => throw null!;
+        public void Close() => throw null!;
     }
 }
 
 namespace GamesByMalcs.Melvor2.Entities
 {
-    public class GameEntity
+    public abstract class GameEntity
     {
+        public abstract Localization.LocalizedString DisplayName { get; }
+        public string Id => throw null!;
         public ReadOnlyDictionary<string, Components.GameComponent> Components => throw null!;
     }
 }
@@ -59,6 +72,13 @@ namespace GamesByMalcs.Melvor2.Components.Experience
     public interface IExperienceTable
     {
         double GetXpForLevel(int level);
+    }
+
+    public interface IExperience
+    {
+        double Xp { get; }
+        int LevelCap { get; }
+        IExperienceTable Table { get; }
     }
 
     public class ExperienceComponent
