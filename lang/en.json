@@ -1,4 +1,21 @@
 {
+  "Time to Stop": "Time to Stop",
+  "Ticked times are shown in the skill footer, after the game's own time until depleted.": "Ticked times are shown in the skill footer, after the game's own time until depleted.",
+  "Time until stop": "Time until stop",
+  "For an action with one of the game's own stop conditions.": "For an action with one of the game's own stop conditions.",
+  "Action Queue: time until step ends": "Action Queue: time until step ends",
+  "For the step the queue is running.": "For the step the queue is running.",
+  "Action Queue: time until loop ends": "Action Queue: time until loop ends",
+  "For a step in a \"Loop until\".": "For a step in a \"Loop until\".",
+  "Measuring message": "Measuring message",
+  "Says that a time is being measured until it is known. Without it, nothing is shown until then.": "Says that a time is being measured until it is known. Without it, nothing is shown until then.",
+  "Close": "Close",
   "{0:numbertime(h):abbr auto noless} until stop": "{0:numbertime(h):abbr auto noless} until stop",
-  "measuring time until stop": "measuring time until stop"
+  "measuring time until stop": "measuring time until stop",
+  "{0:numbertime(h):abbr auto noless} until queue step ends": "{0:numbertime(h):abbr auto noless} until queue step ends",
+  "measuring time until queue step ends": "measuring time until queue step ends",
+  "{0:numbertime(h):abbr auto noless} until queue loop ends": "{0:numbertime(h):abbr auto noless} until queue loop ends",
+  "measuring time until queue loop ends": "measuring time until queue loop ends",
+  "queue loop ends after this round": "queue loop ends after this round",
+  "queue loop ends after this step": "queue loop ends after this step"
 }
