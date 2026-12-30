@@ -2,7 +2,7 @@
 
 A mod for Melvor Idle 2 that shows how long until an action's stop condition is reached. The game already shows "21m 48s until Raw Beef depleted" in the skill footer; with a stop set, the mod adds the time until the stop to that line, for example "21m 48s until Raw Beef depleted · 12m 30s until stop".
 
-![Time to Stop in the skill footer: 17m 20s until Raw Beef depleted, and 4m 36s until stop](docs/nexus-main.png)
+![Time to Stop in the skill footer: 17m 20s until Raw Beef depleted, and 4m 36s until stop. Below it, the settings window](docs/nexus-main.png)
 
 Requires [Melvor Mod Loader](https://github.com/falorfrozen-cmd/MelvorModLoader) 0.3.1 or newer.
 
@@ -17,6 +17,8 @@ To uninstall, delete `mods\TimeToStop`.
 ## Settings
 
 Open **Time to Stop** in the loader's Mods menu (top-bar **Mods** button, F1) to choose what the footer shows: the time until stop, and the "measuring" message shown until a time is known. With the Action Queue mod loaded there are two more: the time until the queue's step ends, and until its loop ends. All are on by default. The choices are kept in `mods\TimeToStop\settings.json`.
+
+![The Time to Stop settings window with four tick boxes: time until stop, Action Queue time until step ends, Action Queue time until loop ends, and measuring message](docs/settings.png)
 
 <details>
 <summary>How it works</summary>
