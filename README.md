@@ -1,24 +1,45 @@
 # Time to Stop
 
-A mod for Melvor Idle 2 that shows how long until an action's stop condition is reached. The game already shows "21m 48s until Raw Beef depleted" in the skill footer; with a stop set, the mod adds the time until the stop to that line, for example "21m 48s until Raw Beef depleted · 12m 30s until stop".
-
 ![Time to Stop in the skill footer: 17m 20s until Raw Beef depleted, and 4m 36s until stop. Below it, the settings window](docs/nexus-main.png)
 
-Requires [Melvor Mod Loader](https://github.com/falorfrozen-cmd/MelvorModLoader) 0.3.1 or newer.
+Shows how long until an action's stop condition is reached in Melvor Idle 2. The game already shows when your materials run out in the skill footer. With a stop set, this mod adds the time until that stop, for example "21m 48s until Raw Beef depleted · 12m 30s until stop".
+
+## Features
+
+- Works with every stop the game offers: reach a level, make a number of items, or gain, own, spend or keep a number of an item.
+- Follows changes in speed, and counts down between actions.
+- With the Action Queue mod, it also shows the time until the queue's step ends, and until the loop ends for a step in a "Loop until".
+- Choose which times are shown in the Time to Stop window (Mods button in the top bar, or F1).
+
+![The Time to Stop settings window with four tick boxes: time until stop, Action Queue time until step ends, Action Queue time until loop ends, and measuring message](docs/settings.png)
+
+## Notes
+
+- It reads "measuring time until stop" until two actions have finished. The time until a queue loop ends needs two finished rounds.
+- With no stop set, the mod adds no time until stop.
+- Action Queue is not required.
+- Your choices are kept in `mods\TimeToStop\settings.json`.
 
 ## Install
 
-1. Install Melvor Mod Loader.
+1. Install [Melvor Mod Loader](https://github.com/falorfrozen-cmd/MelvorModLoader) 0.3.1 or newer.
 2. Download `TimeToStop-<version>.zip` from [Releases](https://github.com/Pdiddy973/MelvorTimeToStopCondition/releases) or [Nexus Mods](https://www.nexusmods.com/melvoridle2/mods/77).
 3. Extract it into the game folder (Steam > right-click Melvor Idle 2 > Manage > Browse local files). The mod ends up in `mods\TimeToStop\TimeToStop.dll`.
+4. Start the game.
 
 To uninstall, delete `mods\TimeToStop`.
 
-## Settings
+## Links
 
-Open **Time to Stop** in the loader's Mods menu (top-bar **Mods** button, F1) to choose what the footer shows: the time until stop, and the "measuring" message shown until a time is known. With the Action Queue mod loaded there are two more: the time until the queue's step ends, and until its loop ends. All are on by default. The choices are kept in `mods\TimeToStop\settings.json`.
+- [Nexus Mods](https://www.nexusmods.com/melvoridle2/mods/77)
+- [Releases](https://github.com/Pdiddy973/MelvorTimeToStopCondition/releases)
+- [Report a problem](https://github.com/Pdiddy973/MelvorTimeToStopCondition/issues)
 
-![The Time to Stop settings window with four tick boxes: time until stop, Action Queue time until step ends, Action Queue time until loop ends, and measuring message](docs/settings.png)
+## Changelog
+
+See [CHANGELOG.md](CHANGELOG.md).
+
+## More
 
 <details>
 <summary>How it works</summary>
@@ -75,9 +96,9 @@ The mod reads a few private parts of the game's skill footer. If a game update r
 
 </details>
 
-## Made with Claude
+## Credits
 
-This mod was written with the help of Claude, Anthropic's AI assistant, and tested in game by Pdiddy973.
+Made with the help of Claude, Anthropic's AI assistant. Built on Melvor Mod Loader by falorfrozen.
 
 ## License
 
